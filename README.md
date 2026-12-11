@@ -51,15 +51,22 @@ My goal is simple: build real products, ship them, and grow into a builder who c
   <img src="https://skillicons.dev/icons?i=nodejs,firebase,androidstudio,kotlin,figma,vercel,npm&perline=7" alt="More Tech"/>
 </p>
  
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">🛠️ Currently Building</h2>
  
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Abhayp56&theme=dark&hide_border=true&background=161B22&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=9DA5B0&currStreakLabel=FFFFFF&sideLabels=9DA5B0&dates=6E7681" alt="GitHub Streak"/>
-</p>
+<table align="center">
+<tr>
+<td align="center" width="33%"><a href="https://github.com/Abhayp56/SPIDY-AI"><b>🕷️ SPIDY AI</b></a><br/><sub>Gemini Live voice assistant with an Orb HUD</sub></td>
+<td align="center" width="33%"><b>🎙️ ARYA</b><br/><sub>Voice AI that listens, thinks and talks back</sub></td>
+<td align="center" width="33%"><b>📊 Marketing AI Reporter</b><br/><sub>Agent that turns marketing data into reports</sub></td>
+</tr>
+<tr>
+<td align="center"><b>💞 Bondly</b><br/><sub>Mobile app for connecting people</sub></td>
+<td align="center"><b>🧭 Campus Navigator</b><br/><sub>Campus navigation for students</sub></td>
+<td align="center"><b>🔒 Next Mission</b><br/><sub>Loading...</sub></td>
+</tr>
+</table>
  
-<h2 align="center">📈 Activity Graph</h2>
+<br/>
  
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhayp56&bg_color=161B22&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true&custom_title=Abhayp56%27s%20Contribution%20Graph" width="100%" alt="Activity Graph"/>
-</p>
+<p align="center"><code>&gt; BUILD. LEARN. REPEAT.</code></p>
  
